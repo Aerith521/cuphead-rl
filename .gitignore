@@ -1,0 +1,36 @@
+# Game-derived material: never publish
+research/
+backups/
+downloads/
+tools/gamecode/*.txt
+videos/
+*.mp4
+
+# Someone else's project kept here for reference
+DQN_Cuphead-main/
+
+# Build outputs
+plugin/bin/
+plugin/CupheadRLBridge/obj/
+tools/**/*.exe
+
+# Python
+__pycache__/
+*.pyc
+.venv*/
+
+# Training outputs, recordings, checkpoints
+runs/
+checkpoints/
+demos/
+data/
+*.pt
+*.npz
+*.log
+events.out.tfevents.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
