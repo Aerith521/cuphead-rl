@@ -20,7 +20,7 @@
 ## 离线分析（读录下来的对局，不需要游戏）
 
 - 训练进度：`salt_report.py`、`per_stage_report.py`、`full_run_report.py`、`night_report.py`、`s1_behaviour.py`、`salt_diagnose.py`
-- 挨打来源：`attack_catalog.py`、`stage2_hit_analysis.py`、`stage4_entry_hp.py`、`generalization_analysis.py`
+- 挨打来源：`attack_catalog.py`、`stage2_hit_analysis.py`、`stage4_entry_hp.py`
 - 预测器 / 模拟器核对：`s2_predict_eval.py`、`s3_predict_check.py`、`s4_sim_check.py`、`player_sim_eval.py`、`player_sim_nb_check.py`、`s2_teacher_check.py`
 - 护盾 / 规划器：`compare_shields_offline.py`、`judge_policies_offline.py`、`eval_planner_offline.py`
 - 评估汇总：`eval_report.py`、`s2_compare.py`、`s2_ab_report.py`、`s4_test_table.py`、`data_stats.py`
@@ -43,5 +43,5 @@
 
 - 第二阶段专项：`train_s2_spec.ps1`、`train_s2_spec_v2.ps1`、`train_s2_spec_v3.ps1`、`train_s2_ab.ps1`、`run_s2_ab.sh`
 - 各阶段第二版：`train_stage3_rules.ps1`、`train_stage4_chaser.ps1`、`train_stages_134.ps1`、`start_per_stage.sh`、`at0800_switch.ps1`、`judge_0800.py`
-- 整场网络：`train_full_v1.ps1`、`start_8games.sh`、`run_full_v2_eval.sh`、`run_full_v2_expert.sh`
+- 整场网络：`train_full_v1.ps1`、`start_8games.sh`、`run_full_v2_eval.sh`
 - 过夜流水线：`queue_round6.ps1`、`night_20261214.ps1`、`overnight_pipeline_20261215.sh`、`overnight_watch.sh`

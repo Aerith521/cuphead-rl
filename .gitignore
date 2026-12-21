@@ -34,3 +34,8 @@ events.out.tfevents.*
 Thumbs.db
 .vscode/
 .idea/
+
+# Expert-mode analysis: kept locally, not published
+docs/generalization_analysis.md
+scripts/generalization_analysis.py
+scripts/run_full_v2_expert.sh
