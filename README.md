@@ -8,6 +8,10 @@
 
 <p align="center"><img src="docs/img/overlay_stage1.png" width="640" alt="第一阶段，插件读到的攻击物框"></p>
 
+
+https://github.com/user-attachments/assets/5741e1df-765b-46ff-909a-d19aa372ee47
+
+
 ## 结果
 
 ### 盐大厨整场（4 滴血，从第一阶段打起，部署时不开护盾）
